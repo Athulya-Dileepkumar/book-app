@@ -6,7 +6,7 @@ import Edit from '../Components/Edit'
 import UploadBookStatus from '../Components/UploadBookStatus'
 import BookStatus from '../Components/BookStatus'
 import PurchaseBooks from '../Components/PurchaseBook'
-import axiosInstance from '../../API/axiosInstance'
+import axiosInstance from '../../../api/axiosInstance'
 
 
 
