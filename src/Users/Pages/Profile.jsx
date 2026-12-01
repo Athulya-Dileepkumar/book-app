@@ -2,7 +2,6 @@
 import React, { useEffect, useState } from 'react'
 import { FaCircleCheck } from 'react-icons/fa6'
 import Header from '../Components/Header'
-import Footer from '../../Components/Footer'
 import Edit from '../Components/Edit'
 import UploadBookStatus from '../Components/UploadBookStatus'
 import BookStatus from '../Components/BookStatus'
@@ -74,7 +73,6 @@ function Profile() {
 
       </div>
 
-      <Footer/>
     </>
   )
 }
