@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { buyBookAPI, viewUserBookAPI } from '../../services/allApi'
 import { FaBackward, FaEye,FaCamera } from 'react-icons/fa'
 import Header from '../Components/Header'
-import axiosInstance from '../../API/axiosInstance'
+import axiosInstance from "../../../api/axiosInstance";
 import {loadStripe} from '@stripe/stripe-js';
 
 

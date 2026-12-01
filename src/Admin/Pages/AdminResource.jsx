@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import AdminHeader  from '../Components/AdminHeader'
 import AdminSidebar from '../Components/AdminSidebar'
 import { getAllBooksAPI, getAllUsersAPI, updateStatusAPI } from '../../services/allApi'
-import axiosInstance from '../../API/axiosInstance'
+import axiosInstance from "../../../api/axiosInstance";
 
 
 function AdminResource() {

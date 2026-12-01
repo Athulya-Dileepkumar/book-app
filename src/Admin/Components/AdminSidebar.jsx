@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { FaDatabase } from 'react-icons/fa'
 import { FaChartSimple, FaGear } from 'react-icons/fa6'
 import { Link } from 'react-router-dom'
-import axiosInstance from '../../API/axiosInstance'
+import axiosInstance from "../../../api/axiosInstance";
 
 
 function AdminSidebar() {

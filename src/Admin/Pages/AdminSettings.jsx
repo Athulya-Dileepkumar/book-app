@@ -5,7 +5,7 @@ import { ToastContainer } from 'react-toastify'
 import { FaPen } from 'react-icons/fa6'
 import { useNavigate } from 'react-router-dom'
 import { adminUpdateAPI } from '../../services/allApi'
-import axiosInstance from '../../API/axiosInstance'
+import axiosInstance from "../../../api/axiosInstance";
 
 
 
